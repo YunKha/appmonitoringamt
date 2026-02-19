@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_card_rounded"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_marginBottom="10dp">
+
+    <!-- Top row: LO number + Status -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tv_nomor_lo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="LO-12345"
+            android:textColor="@color/text_primary"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tersedia"
+            android:textColor="@color/white"
+            android:textSize="11sp"
+            android:background="@drawable/bg_status_available" />
+    </LinearLayout>
+
+    <!-- SPBU -->
+    <TextView
+        android:id="@+id/tv_nomor_spbu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SPBU 12.345.678"
+        android:textColor="@color/accent_light"
+        android:textSize="13sp"
+        android:layout_marginTop="4dp" />
+
+    <!-- Details row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+
+        <TextView
+            android:id="@+id/tv_jenis_produk"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Pertamax"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            android:drawablePadding="4dp" />
+
+        <TextView
+            android:id="@+id/tv_jumlah_kl"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="8000 L"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            android:layout_marginEnd="16dp" />
+
+        <TextView
+            android:id="@+id/tv_jarak_tempuh"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="50 KM"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+</LinearLayout>

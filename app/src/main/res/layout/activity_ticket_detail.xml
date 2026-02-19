@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark"
+    android:orientation="vertical">
+
+    <!-- Top bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/primary_dark"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="12dp">
+
+        <ImageButton
+            android:id="@+id/btn_back"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_menu_close_clear_cancel"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Detail Tiket"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginStart="12dp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Ticket Info Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card_rounded"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📋 Informasi Tiket"
+                    android:textColor="@color/primary_light"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="12dp" />
+
+                <!-- Nomor LO -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Nomor LO" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                <TextView android:id="@+id/tv_nomor_lo" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+
+                <!-- Nomor SPBU -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Nomor SPBU" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                <TextView android:id="@+id/tv_nomor_spbu" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+
+                <!-- Ship To -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Nomor Ship To" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                <TextView android:id="@+id/tv_nomor_ship_to" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+
+                <!-- Jumlah KL -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Jumlah KL/DO" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                <TextView android:id="@+id/tv_jumlah_kl" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/accent_light" android:textSize="15sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+
+                <!-- Jenis Produk -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Jenis Produk" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                <TextView android:id="@+id/tv_jenis_produk" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+
+                <!-- Jarak Tempuh -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Jarak Tempuh" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                <TextView android:id="@+id/tv_jarak_tempuh" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+
+                <!-- Status -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Status" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                <TextView android:id="@+id/tv_status" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Sopir Info Card -->
+            <LinearLayout
+                android:id="@+id/layout_sopir_info"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card_rounded"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_marginBottom="12dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🚛 Informasi Sopir"
+                    android:textColor="@color/primary_light"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Nama Sopir" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                <TextView android:id="@+id/tv_nama_sopir" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Nomor Karnet" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                <TextView android:id="@+id/tv_nomor_karnet" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+
+                <TextView android:id="@+id/tv_taken_at" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/text_secondary" android:textSize="13sp" android:visibility="gone" />
+
+                <TextView android:id="@+id/tv_completed_at" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/text_secondary" android:textSize="13sp" android:visibility="gone" />
+            </LinearLayout>
+
+            <!-- Photos -->
+            <LinearLayout
+                android:id="@+id/layout_photos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📷 Dokumentasi Foto"
+                    android:textColor="@color/primary_light"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="12dp" />
+            </LinearLayout>
+
+            <ProgressBar
+                android:id="@+id/progress_bar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:visibility="gone" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
